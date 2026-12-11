@@ -11,7 +11,7 @@ _An Offline Academic Analogizer with RAG and Semantic Structure Mapping_
 
 For full system specifics, please see the full report in: IAT460_KCFedellaga_Metaphrast_FinalReport.pdf
 
-Artifact: **Structured 4-Part Explanation** --- A scaffolded response containing `1. STORY`, `2. MAPPING`, `3. MISMATCHES`, and `4. PLAIN EXPLANATION`.
+Artifact: **Structured 4-Part Explanation** --- `1. STORY`, `2. MAPPING`, `3. MISMATCHES`, and `4. PLAIN EXPLANATION`.
 
 ---
 
